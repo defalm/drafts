@@ -4,7 +4,7 @@
 <title>Колибри — наращивание волос в Пензе</title>
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#fcf8f5">
 <meta name="description" content="Макет сайта студии «Колибри» в Пензе. Подбор длины волос и сравнение до и после.">
-<link rel="preload" href="atelier.png" as="image"><link rel="stylesheet" href="style.css?v=kolibri2">
+<link rel="preload" href="after.webp" as="image"><link rel="stylesheet" href="style.css?v=studio4">
 </head><body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs><symbol id="bird" viewBox="0 0 74 66">
@@ -20,7 +20,7 @@
 <button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="links"><i></i><i></i></button>
 </div></header>
 <main>
-<section class="hero"><div class="portrait" role="img" aria-label="Длинные каштановые волосы с мягкими волнами"></div>
+<section class="hero"><div class="portrait" role="img" aria-label="Светлые волосы после процедуры в студии «Колибри»"></div>
 <div class="wrap heroInner"><div class="copy">
 <a class="location" href="#visit"><svg><use href="#pin"/></svg>Пенза, Московская, 15</a>
 <h1>Наращивание<br><em>волос</em></h1>
@@ -28,31 +28,36 @@
 <div class="actions"><a class="btn" href="#price">Рассчитать стоимость</a><a class="under" href="#look">До и после</a></div>
 </div></div></section>
 <section class="wrap pair" id="look">
-<div class="compare">
-<div class="slide"><div class="full" role="img" aria-label="После наращивания"></div><div class="short" role="img" aria-label="До наращивания"></div>
+<div class="two">
+<figure><img src="before.webp" width="1152" height="1536" alt="Волосы до процедуры"><figcaption>До</figcaption></figure>
+<figure><img src="after.webp" width="1152" height="1536" alt="Волосы после процедуры"><figcaption>После</figcaption></figure>
+</div>
+<div class="explain"><div class="kicker">До и после</div><h2>Больше <em>густоты</em></h2>
+<p>Посмотрите, как изменился объём волос у кончиков. Светлые пряди мягко переходят в основной оттенок.</p>
+<button type="button" class="under" id="enlarge">Сравнить крупно</button></div>
+<dialog id="gallery" aria-label="Сравнить фотографии до и после">
+<div class="toolbar"><strong>До и после</strong><button type="button" id="dismiss" aria-label="Закрыть">×</button></div>
+<div class="slide"><div class="full" role="img" aria-label="После процедуры"></div><div class="short" role="img" aria-label="До процедуры"></div>
 <div class="split"><span>‹&ensp;›</span></div>
-<span class="tag">До</span><span class="tag after">После</span>
 <input id="reveal" type="range" min="0" max="100" value="48" aria-label="Сравнить до и после"></div>
-<small>Наглядный пример. Изображения созданы для макета.</small></div>
-<div class="explain"><div class="kicker">До и после</div><h2>От плеч <em>до талии</em></h2>
-<p>Сдвиньте разделитель на фото, чтобы сравнить длину и густоту. Если хочется сохранить свою длину, можно добавить объём только на концах.</p>
-<a class="under" href="#price">Подобрать длину</a></div></section>
+<div class="toolbar"><button id="first">До</button><small>Двигайте ползунок</small><button id="last">После</button></div></dialog>
+</section>
 <section class="calc" id="price"><div class="wrap grid">
 <div class="calcIntro"><div class="kicker">Подбор прядей</div><h2>Сколько стоит <br><em>наращивание?</em></h2>
-<p>Выберите длину по фото и укажите вес прядей. Сумма изменится сразу.</p></div>
+<p>Выберите желаемую длину и вес прядей. Калькулятор покажет примерную стоимость, а мастер уточнит её по фото ваших волос.</p></div>
 <form id="selection"><fieldset class="lengths"><legend>Желаемая длина</legend>
 <div class="looks">
-<label><input name="length" type="radio" value="40"><span class="lookPhoto" aria-hidden="true"></span><span class="cm">40 см</span></label>
-<label><input name="length" type="radio" value="50" checked><span class="lookPhoto" aria-hidden="true"></span><span class="cm">50 см</span></label>
-<label><input name="length" type="radio" value="60"><span class="lookPhoto" aria-hidden="true"></span><span class="cm">60 см</span></label>
-<label><input name="length" type="radio" value="70"><span class="lookPhoto" aria-hidden="true"></span><span class="cm">70 см</span></label>
-</div><small>Пример для сравнения. Как будет смотреться длина, зависит от вашего роста и места крепления прядей.</small></fieldset>
+<label><input name="length" type="radio" value="40"><span class="cm">40 см</span></label>
+<label><input name="length" type="radio" value="50" checked><span class="cm">50 см</span></label>
+<label><input name="length" type="radio" value="60"><span class="cm">60 см</span></label>
+<label><input name="length" type="radio" value="70"><span class="cm">70 см</span></label>
+</div><small>Как будет смотреться длина, зависит от вашего роста и места крепления прядей.</small></fieldset>
 <div class="calcControls">
 <fieldset><legend>Вес прядей</legend><div class="choices">
 <label><input name="mass" type="radio" value="50">50 г</label><label><input name="mass" type="radio" value="100" checked>100 г</label><label><input name="mass" type="radio" value="150">150 г</label></div>
 <p class="massNote" aria-live="polite"></p></fieldset>
 <div class="total">Пример расчёта <output aria-live="polite"></output></div>
-<small>Цены в макете условные. Для точного расчёта отправьте мастеру фото своих волос при дневном свете.</small>
+<small>Расчёт демонстрационный. Актуальные цены уточняйте в студии.</small>
 <a id="quote" class="btn" target="_blank" rel="noopener" href="https://wa.me/79004689189"><svg><use href="#wa"/></svg>Уточнить в WhatsApp</a></div></form>
 </div></section>
 <section id="faq" class="wrap grid"><div><div class="kicker">Перед визитом</div><h2>Частые <em>вопросы</em></h2></div>
@@ -65,7 +70,7 @@
 <footer id="visit"><div class="wrap"><a class="brand" href="#top"><svg><use href="#bird"/></svg>Колибри</a>
 <div class="contact"><div><h2>Ждём вас <em>в Пензе</em></h2><a class="map" href="https://yandex.ru/maps/?text=Пенза%2C%20Московская%2C%2015" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Московская, 15 · На карте</a></div>
 <div><a class="tel" href="tel:+79004689189">+7 900 468-91-89</a><a href="https://wa.me/79004689189" class="btn" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Написать в WhatsApp</a></div></div>
-<small>Макет сайта «Колибри». Изображения созданы с помощью ИИ. Цены приведены для примера.</small></div></footer>
+<small>Макет сайта «Колибри». Цены приведены для примера.</small></div></footer>
 <script>
 const q=s=>document.querySelector(s),menu=q('#menu'),nav=q('nav');
 function toggle(open){menu.setAttribute('aria-expanded',open);nav.classList.toggle('open',open)}
@@ -73,6 +78,12 @@ menu.onclick=()=>toggle(!nav.classList.contains('open'));
 document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
 document.onkeydown=e=>{if(e.key==='Escape')toggle(false)};
 const range=q('#reveal');range.oninput=()=>range.parentElement.style.setProperty('--pos',range.value+'%');range.oninput();
+const gallery=q('#gallery');
+function position(p){range.value=p;range.oninput()}
+q('#enlarge').onclick=()=>{position(48);gallery.showModal()};
+q('#first').onclick=()=>position(100);q('#last').onclick=()=>position(0);
+q('#dismiss').onclick=()=>gallery.close();
+gallery.onclick=e=>{if(e.target===gallery){const r=gallery.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)gallery.close()}};
 const f=q('form');function update(){
 const v=new FormData(f),l=v.get('length'),g=v.get('mass'),cost=3000+(+l*2+10)*g;
 q('.massNote').textContent=({'50':'Лёгкое загущение. Если хочется добавить объём на концах и сохранить свою длину.','100':'Для заметного удлинения и дополнительного объёма по всей длине.','150':'Для более густого среза. Подходящий вес мастер определит по состоянию ваших волос.'})[g];
