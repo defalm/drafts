@@ -4,7 +4,7 @@
 <title>Колибри — наращивание волос в Пензе</title>
 <meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#fdfcfd">
 <meta name="description" content="Студия «Колибри» в Пензе. Наращивание и загущение волос, цветные пряди. Цены, работы и запись через WhatsApp.">
-<link rel="preload" href="images/after.jpg" as="image"><link rel="stylesheet" href="style.css?v=studio6">
+<link rel="preload" href="images/shades.jpg" as="image"><link rel="stylesheet" href="style.css?v=studio7">
 </head><body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs><symbol id="bird" viewBox="0 0 74 66">
@@ -28,7 +28,7 @@
 <div class="actions"><a class="btn" href="#booking">Записаться онлайн</a><a class="under" href="#price">Посмотреть прайс</a></div>
 <div class="rates"><a href="#price">от 2 500 ₽<small>Загущение волос</small></a><a href="#price">4 500 ₽<small>Полное наращивание</small></a></div>
 </div>
-<button type="button" class="portrait" id="enlarge" aria-haspopup="dialog"><img src="images/after.jpg" width="1152" height="1536" fetchpriority="high" alt="Светлые волосы после процедуры в студии «Колибри»"><span>Холодный блонд<small>Сравнить до и после</small></span></button>
+<a class="portrait" href="#look"><img src="images/shades.jpg" width="690" height="920" fetchpriority="high" alt="Натуральные оттенки прядей от светлого блонда до каштанового"><span>Подбор оттенка<small>Смотреть до и после</small></span></a>
 </section>
 <div class="band"><div class="wrap"><a href="#price">Наращивание</a><b aria-hidden="true"></b><a href="#price">Загущение</a><b aria-hidden="true"></b><a href="#works">Цветные пряди</a><b aria-hidden="true"></b><a href="#studio">Подбор оттенка</a></div></div>
 <section class="wrap pad" id="price">
@@ -37,12 +37,22 @@
 <div class="tools">Прайс по категориям<button id="expand">Раскрыть все</button></div>
 <details class="category" open><summary>Длина и густота<small>2 услуги</small></summary><div class="row"><span>Полное наращивание волос</span><strong>4 500 ₽</strong><a href="#booking" data-choice="0">Записаться</a></div><div class="row"><span>Загущение одной зоны</span><strong>от 2 500 ₽</strong><a href="#booking" data-choice="1">Записаться</a></div></details><details class="category" ><summary>Цветные пряди и мелирование<small>3 услуги</small></summary><div class="row"><span>Цветные пряди</span><strong>1 000 ₽</strong><a href="#booking" data-choice="2">Записаться</a></div><div class="row"><span>Цветные пряди у висков</span><strong>1 500 ₽</strong><a href="#booking" data-choice="3">Записаться</a></div><div class="row"><span>Эффект мелирования или скрытого окрашивания</span><strong>2 500 ₽</strong><a href="#booking" data-choice="4">Записаться</a></div></details><details class="category" ><summary>Ресницы и макияж<small>2 услуги</small></summary><div class="row"><span>Наращивание ресниц</span><strong>750 ₽</strong><a href="#booking" data-choice="5">Записаться</a></div><div class="row"><span>Перманентный макияж</span><strong>3 000 ₽</strong><a href="#booking" data-choice="6">Записаться</a></div></details>
 <small>Цены из <a class="inline" href="https://yandex.com/maps/org/kolibri/105489905608/prices/" target="_blank" rel="noopener">карточки студии на Яндекс Картах</a>. Актуальную стоимость уточните перед визитом.</small></section>
-<div id="look"><dialog id="gallery" aria-label="Сравнить фотографии до и после">
+<section class="tint" id="look" aria-labelledby="lookTitle">
+<div class="wrap pad comparison">
+<button type="button" class="duo" aria-label="Увеличить фотографии до и после" aria-haspopup="dialog">
+<span><img src="images/before.jpg" width="1152" height="1536" alt="До загущения волос"><span>До</span></span>
+<span><img src="images/after.jpg" width="1152" height="1536" alt="После загущения волос"><span>После</span></span>
+</button>
+<div class="story"><div class="kicker">Загущение волос</div><h2 id="lookTitle">До <em>и после</em></h2>
+<p>Сохранили холодный оттенок блонда и добавили густоту на кончиках. Теперь срез выглядит ровнее и плотнее.</p>
+<button type="button" id="enlarge" class="under" aria-haspopup="dialog">Сравнить крупно</button></div>
+</div>
+<dialog id="gallery" aria-label="Сравнить фотографии до и после">
 <div class="toolbar"><strong>До и после</strong><button type="button" id="dismiss" aria-label="Закрыть">×</button></div>
-<div class="slide"><div class="full" role="img" aria-label="После процедуры"></div><img src="images/before.jpg" class="short" width="1152" height="1536" alt="До процедуры">
+<div class="slide"><div class="full" role="img" aria-label="После процедуры"></div><div class="short" role="img" aria-label="До процедуры"></div>
 <div class="split"><span aria-hidden="true"></span></div>
 <input id="reveal" type="range" min="0" max="100" value="48" aria-label="Сравнить до и после"></div>
-<div class="toolbar"><button id="first">До</button><small>Двигайте ползунок</small><button id="last">После</button></div></dialog></div>
+<div class="toolbar"><button id="first">До</button><small>Двигайте ползунок</small><button id="last">После</button></div></dialog></section>
 <section class="wrap pad" id="works">
 <div class="head"><div><div class="kicker">Работы мастеров</div><h2>Разные образы <em>«Колибри»</em></h2></div><a class="under" href="https://yandex.com/maps/org/kolibri/105489905608/gallery/" target="_blank" rel="noopener">Все фото на Яндекс Картах</a></div>
 <div class="portfolio">
@@ -59,7 +69,7 @@
 <p>У корней и на кончиках цвет часто отличается. Поэтому мы прикладываем пряди к волосам по всей длине и смотрим, как они сочетаются при разном освещении.</p>
 <p>Хотите увидеть себя с яркими прядями или мелированием? Покажите мастеру понравившееся фото. Такой эффект можно получить без окрашивания своих волос.</p>
 <a class="under" href="#booking">Обсудить с мастером</a></div></div></section>
-<div class="wrap detailsPhotos"><button class="photo" type="button" aria-label="Увеличить фото — Натуральные оттенки"><span class="frame"><img src="images/shades.jpg" width="690" height="920" alt="Натуральные оттенки" loading="eager"></span><span class="caption">Натуральные оттенки</span></button><button class="photo" type="button" aria-label="Увеличить фото — Рабочее место мастера"><span class="frame"><img src="images/studio.jpg" width="690" height="920" alt="Рабочее место мастера" loading="eager"></span><span class="caption">Рабочее место мастера</span></button><button class="photo" type="button" aria-label="Увеличить фото — Палитра прядей"><span class="frame"><img src="images/palette.jpg" width="690" height="920" alt="Палитра прядей" loading="eager"></span><span class="caption">Палитра прядей</span></button></div>
+<div class="wrap detailsPhotos"><button class="photo" type="button" aria-label="Увеличить фото — Рабочее место мастера"><span class="frame"><img src="images/studio.jpg" width="690" height="920" alt="Рабочее место мастера" loading="eager"></span><span class="caption">Рабочее место мастера</span></button><button class="photo" type="button" aria-label="Увеличить фото — Палитра прядей"><span class="frame"><img src="images/palette.jpg" width="690" height="920" alt="Палитра прядей" loading="eager"></span><span class="caption">Палитра прядей</span></button></div>
 <section id="faq" class="wrap grid pad"><div><div class="kicker">Перед визитом</div><h2>Частые <em>вопросы</em></h2></div>
 <div><details><summary>Как выбрать длину?</summary><p>Покажите мастеру фото желаемого результата. Одна и та же длина прядей выглядит по-разному в зависимости от роста и того, где их закрепят.</p></details>
 <details><summary>Что прислать для консультации?</summary><p>Сделайте фото распущенных волос со спины при дневном свете, без фильтров. Важно, чтобы были видны корни и кончики. Напишите, что хочется изменить.</p></details>
@@ -106,7 +116,15 @@ document.onkeydown=e=>{if(e.key==='Escape')toggle(false)};
 const range=q('#reveal');range.oninput=()=>range.parentElement.style.setProperty('--pos',range.value+'%');range.oninput();
 const gallery=q('#gallery');
 function position(p){range.value=p;range.oninput()}
-q('#enlarge').onclick=()=>{position(48);q('.full').style.backgroundImage='url('+q('.portrait img').src+')';gallery.showModal()};
+function compare(){
+  const [before,after]=document.querySelectorAll('.duo img');
+  q('.short').style.backgroundImage='url("'+before.src+'")';
+  q('.full').style.backgroundImage='url("'+after.src+'")';
+  position(48);
+  gallery.showModal();
+}
+q('#enlarge').onclick=compare;
+q('.duo').onclick=compare;
 q('#first').onclick=()=>position(100);q('#last').onclick=()=>position(0);
 q('#dismiss').onclick=()=>gallery.close();
 gallery.onclick=e=>{if(e.target===gallery){const r=gallery.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)gallery.close()}};
