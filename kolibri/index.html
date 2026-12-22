@@ -38,18 +38,22 @@
 <p>Сдвиньте разделитель на фото, чтобы сравнить длину и густоту. Если хочется сохранить свою длину, можно добавить объём только на концах.</p>
 <a class="under" href="#price">Подобрать длину</a></div></section>
 <section class="calc" id="price"><div class="wrap grid">
-<div><div class="kicker">Подбор прядей</div><h2>Сколько стоит<br><em>наращивание?</em></h2>
-<p>Выберите длину и объём. Чтобы уточнить стоимость, отправьте мастеру свой выбор и фото волос при дневном свете.</p>
-<small>Для демонстрации использованы условные цены. Стоимость в студии уточняйте у мастера.</small></div>
-<form><fieldset><legend>Желаемая длина</legend><div class="choices">
-<label><input name="length" type="radio" value="40">40 см</label>
-<label><input name="length" type="radio" value="50" checked>50 см</label>
-<label><input name="length" type="radio" value="60">60 см</label>
-<label><input name="length" type="radio" value="70">70 см</label></div></fieldset>
-<fieldset><legend>Объём</legend><div class="choices">
-<label><input name="mass" type="radio" value="50">50 г</label><label><input name="mass" type="radio" value="100" checked>100 г</label><label><input name="mass" type="radio" value="150">150 г</label></div></fieldset>
+<div class="calcIntro"><div class="kicker">Подбор прядей</div><h2>Сколько стоит <br><em>наращивание?</em></h2>
+<p>Выберите длину по фото и укажите вес прядей. Сумма изменится сразу.</p></div>
+<form id="selection"><fieldset class="lengths"><legend>Желаемая длина</legend>
+<div class="looks">
+<label><input name="length" type="radio" value="40"><span class="lookPhoto" aria-hidden="true"></span><span class="cm">40 см</span></label>
+<label><input name="length" type="radio" value="50" checked><span class="lookPhoto" aria-hidden="true"></span><span class="cm">50 см</span></label>
+<label><input name="length" type="radio" value="60"><span class="lookPhoto" aria-hidden="true"></span><span class="cm">60 см</span></label>
+<label><input name="length" type="radio" value="70"><span class="lookPhoto" aria-hidden="true"></span><span class="cm">70 см</span></label>
+</div><small>Пример для сравнения. Как будет смотреться длина, зависит от вашего роста и места крепления прядей.</small></fieldset>
+<div class="calcControls">
+<fieldset><legend>Вес прядей</legend><div class="choices">
+<label><input name="mass" type="radio" value="50">50 г</label><label><input name="mass" type="radio" value="100" checked>100 г</label><label><input name="mass" type="radio" value="150">150 г</label></div>
+<p class="massNote" aria-live="polite"></p></fieldset>
 <div class="total">Пример расчёта <output aria-live="polite"></output></div>
-<a id="quote" class="btn" target="_blank" rel="noopener" href="https://wa.me/79004689189"><svg><use href="#wa"/></svg>Уточнить в WhatsApp</a></form>
+<small>Цены в макете условные. Для точного расчёта отправьте мастеру фото своих волос при дневном свете.</small>
+<a id="quote" class="btn" target="_blank" rel="noopener" href="https://wa.me/79004689189"><svg><use href="#wa"/></svg>Уточнить в WhatsApp</a></div></form>
 </div></section>
 <section id="faq" class="wrap grid"><div><div class="kicker">Перед визитом</div><h2>Частые <em>вопросы</em></h2></div>
 <div><details><summary>Как выбрать длину?</summary><p>Покажите мастеру фото желаемого результата. Одна и та же длина прядей выглядит по-разному в зависимости от роста и того, где их закрепят.</p></details>
@@ -61,7 +65,7 @@
 <footer id="visit"><div class="wrap"><a class="brand" href="#top"><svg><use href="#bird"/></svg>Колибри</a>
 <div class="contact"><div><h2>Ждём вас <em>в Пензе</em></h2><a class="map" href="https://yandex.ru/maps/?text=Пенза%2C%20Московская%2C%2015" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Московская, 15 · На карте</a></div>
 <div><a class="tel" href="tel:+79004689189">+7 900 468-91-89</a><a href="https://wa.me/79004689189" class="btn" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Написать в WhatsApp</a></div></div>
-<small>Демонстрационный макет сайта студии «Колибри». Фото и цены приведены для примера.</small></div></footer>
+<small>Макет сайта «Колибри». Изображения созданы с помощью ИИ. Цены приведены для примера.</small></div></footer>
 <script>
 const q=s=>document.querySelector(s),menu=q('#menu'),nav=q('nav');
 function toggle(open){menu.setAttribute('aria-expanded',open);nav.classList.toggle('open',open)}
@@ -71,6 +75,7 @@ document.onkeydown=e=>{if(e.key==='Escape')toggle(false)};
 const range=q('#reveal');range.oninput=()=>range.parentElement.style.setProperty('--pos',range.value+'%');range.oninput();
 const f=q('form');function update(){
 const v=new FormData(f),l=v.get('length'),g=v.get('mass'),cost=3000+(+l*2+10)*g;
+q('.massNote').textContent=({'50':'Лёгкое загущение. Если хочется добавить объём на концах и сохранить свою длину.','100':'Для заметного удлинения и дополнительного объёма по всей длине.','150':'Для более густого среза. Подходящий вес мастер определит по состоянию ваших волос.'})[g];
 q('output').textContent=cost.toLocaleString('ru-RU')+' ₽';
 q('#quote').href='https://wa.me/79004689189?text='+encodeURIComponent('Здравствуйте! Хочу уточнить стоимость наращивания волос в «Колибри». Рассматриваю длину '+l+' см и объём '+g+' г. Подскажите, подойдёт ли мне такой вариант?')}
 f.onchange=update;update();
