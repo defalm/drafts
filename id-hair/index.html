@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#faf7f2">
+  <title>ID H.A.I.R — Стрижки и наращивание волос в Пензе</title>
+  <meta name="description" content="Студия красоты волос ID H.A.I.R в Пензе. Стрижки, наращивание волос и обучение мастеров. Тамбовская, 1.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/font2.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body id="top">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+    <symbol id="tel" viewBox="0 0 24 24"><path d="M8.2 3.2 10 7.6c.3.7.1 1.2-.5 1.8l-1.6 1.4a15 15 0 0 0 5.3 5.3l1.4-1.6c.6-.6 1.1-.8 1.8-.5l4.4 1.8c.8.4 1.1.9.9 1.9l-.6 2.8c-.2 1-1 1.6-2 1.5C10.7 21.3 2.7 13.3 2 4.9c-.1-1 .5-1.8 1.5-2l2.8-.6c1-.2 1.5.1 1.9.9Z"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18m-13 4h1m3 0h1m3 0h1m-9 3.5h1m3 0h1"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top">ID H.A.I.R<span>Студия красоты волос · Пенза</span></a>
+      <nav id="nav" aria-label="Разделы сайта">
+        <a href="#works">Работы</a><a href="#services">Услуги</a>
+        <a href="#education">Обучение</a><a href="#contacts">Контакты</a>
+      </nav>
+      <div class="quick">
+        <a class="phone" href="tel:+79374157788" aria-label="Позвонить +7 937 415-77-88"><svg><use href="#tel"/></svg><span>+7 937 415-77-88</span></a>
+        <button class="btn book" data-book><svg><use href="#calendar"/></svg>Записаться</button>
+        <button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-label="Студия красоты волос">
+      <div class="showcase" aria-label="Примеры причёсок" aria-roledescription="Карусель" role="region">
+        <img src="assets/4584409.jpg" alt="Длинные каштановые волосы с объёмными волнами, вид со спины" fetchpriority="high">
+        <img src="assets/11690875.jpg" alt="Светлые локоны с плавным переходом оттенков" hidden>
+        <img src="assets/9637570.jpg" alt="Мягкие волны на тёмных волосах" hidden>
+        <div class="switch">
+          <div class="steps" aria-live="polite"></div>
+          <div class="controls">
+            <button class="circle prev" aria-label="Предыдущее фото"><svg><use href="#next"/></svg></button>
+            <button class="circle next" aria-label="Следующее фото"><svg><use href="#next"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="intro">
+        <h1>Стрижки и<br>наращивание<br>волос <em>в Пензе</em></h1>
+        <p>Посмотрите работы и выберите мастера. <br>Для мастеров — отдельный раздел об обучении.</p>
+        <div class="actions">
+          <a class="btn" href="#works">Выбрать мастера</a>
+          <a class="btn outline" href="#education">Обучение</a>
+        </div>
+        <a class="where" href="#contacts"><svg><use href="#pin"/></svg>Тамбовская, 1 <b>·</b> Ежедневно с 08:00 до 22:00</a>
+      </div>
+    </section>
+    <section class="wrap block" id="works">
+      <div class="heading">
+        <h2>Выберите мастера <em>по работам</em></h2>
+        <div class="filters" role="group" aria-label="Фильтр по услуге">
+          <button data-filter="all" aria-pressed="true">Все</button>
+          <button data-filter="length" aria-pressed="false">Наращивание</button>
+          <button data-filter="cut" aria-pressed="false">Стрижки</button>
+        </div>
+      </div>
+      <div class="grid" aria-live="polite"></div>
+      <p class="note">Визуальные примеры для макета. <a href="assets/credits.txt" target="_blank" rel="noopener">Фотографии Pexels</a></p>
+    </section>
+    <section class="wrap" id="services">
+      <h2>Услуги</h2>
+      <div id="prices"></div>
+    </section>
+    <section id="education">
+      <img src="assets/6487888.jpg" loading="lazy" alt="Парикмахер показывает технику работы с прядью">
+      <div>
+        <h2>Обучение <em>для мастеров</em></h2>
+        <p>Запросите программу, стоимость и даты ближайшего обучения в ID H.A.I.R.</p>
+        <div id="courses"></div>
+        <a class="btn" id="study" target="_blank" rel="noopener">Получить программу и стоимость</a>
+      </div>
+    </section>
+    <section class="wrap block" id="contacts">
+      <h2>Контакты</h2>
+      <div class="contact-grid">
+        <div><h3>Пенза, ул. Тамбовская, 1</h3>
+          <p>Первый этаж, мкр. Южная Поляна. <br>От остановки «Тамбовская застава» около 70 м.</p>
+          <a class="link" href="https://yandex.ru/maps/?ll=45.000466%2C53.173616&amp;z=18&amp;pt=45.000466%2C53.173616%2Cpm2rdm" target="_blank" rel="noopener"><svg><use href="#pin"/></svg>Открыть в Яндекс Картах</a>
+        </div>
+        <div><h3>С 08:00 до 22:00</h3><p>Ежедневно, <br>по предварительной записи.</p></div>
+        <div><h3><a href="tel:+79374157788">+7 937 415-77-88</a></h3>
+          <div class="social">
+            <a class="btn outline" href="https://wa.me/79374157788" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn outline" href="https://t.me/+79374157788" target="_blank" rel="noopener">Telegram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#top">ID H.A.I.R</a><a href="#top">Наверх</a></footer>
+  <div class="dock" hidden><button class="btn book" data-book><svg><use href="#calendar"/></svg>Записаться</button></div>
+  <dialog id="viewer" aria-labelledby="viewer-title">
+    <button class="circle close" aria-label="Закрыть"><svg><use href="#close"/></svg></button>
+    <div id="images"></div>
+    <div class="description">
+      <div><h3 id="viewer-title"></h3><p id="stylist"></p></div>
+      <a class="btn" id="want" target="_blank" rel="noopener">Хочу такой результат</a>
+    </div>
+    <div class="alternatives"><span>Черновик в WhatsApp</span><a href="tel:+79374157788">Позвонить</a></div>
+  </dialog>
+  <dialog id="booking" aria-labelledby="booking-title">
+    <button class="circle close" aria-label="Закрыть"><svg><use href="#close"/></svg></button>
+    <h2 id="booking-title">Запись в студию</h2>
+    <p>Выберите услугу, чтобы уточнить свободное время в WhatsApp.</p>
+    <div id="choices"></div>
+    <a class="phone" href="tel:+79374157788"><svg><use href="#tel"/></svg>+7 937 415-77-88</a>
+  </dialog>
+</body>
+</html>
